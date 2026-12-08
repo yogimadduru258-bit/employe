@@ -39,14 +39,14 @@
 			            <environment>Sandbox</environment>
 			            <businessGroupId>ed18ba63-f16b-4a9a-8298-7524c35e8763</businessGroupId>
 			            
-			            <target>${targetName}</target>
+			            <target>${env.CH2_TARGET}</target>
 			            <muleVersion>${app.runtime}</muleVersion>
 			            <applicationName>paralleel</applicationName>
 			            <replicas>1</replicas>
 			            <vCores>0.1</vCores>
 
-			            <connectedAppClientId>${ANYPOINT_CLIENT_ID}</connectedAppClientId>
-			            <connectedAppClientSecret>${ANYPOINT_CLIENT_SECRET}</connectedAppClientSecret>
+			            <connectedAppClientId>${env.anypoint-client-id}</connectedAppClientId>
+			            <connectedAppClientSecret>${env.anypoint-secret}</connectedAppClientSecret>
 			            <connectedAppGrantType>client_credentials</connectedAppGrantType>
 			        </cloudhub2Deployment>
     </configuration>
